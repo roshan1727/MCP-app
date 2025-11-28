@@ -1,0 +1,21 @@
+fastapi
+uvicorn
+python-dotenv
+
+# --- LangChain compatible set ---
+langchain
+langchain-community
+langchain-core
+
+# SQLAlchemy pinned for HANA compatibility
+SQLAlchemy==1.4.52
+sqlalchemy-hana==1.0.0
+hdbcli~=2.10
+
+# MCP SDK
+mcp[cli]
+
+# SAP Gen AI SDK
+sap-ai-sdk-gen[all]==5.3.4
+
+pydantic~=2.6

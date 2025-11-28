@@ -1,0 +1,15 @@
+---
+applications:
+  - name: fiori-mcp-service
+    memory: 2G
+    disk_quota: 3G
+    buildpacks:
+      - python_buildpack
+    command: uvicorn fiori_api:app --host 0.0.0.0 --port ${PORT}
+    env:
+      PYTHONPATH: .
+      AICORE_CLIENT_ID: sb-42a29a03-b2f4-47de-9a41-e0936be9aaf5!b256749|aicore!b164
+      AICORE_CLIENT_SECRET: b5e6493a-a6acb5e6caee-15aa-493a-a6ac-1fef0ab6e9fe$Satg7UGYPLsz5YYeXefHpbwTfEqqCkQEbasMDPGHAgU=
+      AICORE_AUTH_URL: https://gen-ai.authentication.us10.hana.ondemand.com
+      AICORE_BASE_URL: https://api.ai.prod.us-east-1.aws.ml.hana.ondemand.com/v2
+      AICORE_RESOURCE_GROUP: default
